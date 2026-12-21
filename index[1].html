@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Fatima Siddique, BS Artificial Intelligence student.">
+  <title>Fatima Siddique | Portfolio</title>
+  <style>
+    :root {
+      --navy: #273449;
+      --navy-light: #34445d;
+      --accent: #8fb8d8;
+      --paper: #f5f7fa;
+      --white: #ffffff;
+      --ink: #273449;
+      --muted: #667386;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .hero {
+      background: linear-gradient(135deg, var(--navy), var(--navy-light));
+      color: var(--white);
+      padding: 64px 22px 72px;
+      text-align: center;
+    }
+    .avatar {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 18px;
+      border: 3px solid rgba(255,255,255,.8);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--white);
+      color: var(--navy);
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    .hero h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.2rem); }
+    .hero p { margin: 8px 0 0; color: #e0e8f1; font-size: 1.1rem; }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 22px;
+      padding: 15px 18px;
+      background: var(--white);
+      box-shadow: 0 3px 14px rgba(20,35,55,.07);
+      position: sticky;
+      top: 0;
+      z-index: 5;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--navy);
+      font-size: .93rem;
+      font-weight: 700;
+    }
+    nav a:hover { color: #477da8; }
+    main { width: min(1000px, calc(100% - 36px)); margin: 34px auto 60px; }
+    section {
+      background: var(--white);
+      padding: 28px 32px;
+      margin: 0 0 22px;
+      border-radius: 14px;
+      box-shadow: 0 5px 22px rgba(20,35,55,.055);
+      scroll-margin-top: 82px;
+    }
+    h2 {
+      color: var(--navy);
+      margin: 0 0 18px;
+      font-size: 1.45rem;
+      border-bottom: 2px solid #d9e2ec;
+      padding-bottom: 10px;
+    }
+    .intro { color: var(--muted); max-width: 760px; margin: 0; }
+    .education-item {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid #edf0f4;
+    }
+    .education-item:last-child { border-bottom: 0; }
+    .date { color: var(--muted); font-size: .95rem; }
+    .education-item h3 { margin: 0; font-size: 1.05rem; }
+    .education-item p { margin: 3px 0 0; color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tag {
+      background: #edf3f8;
+      color: var(--navy);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: .94rem;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .contact-card {
+      background: #f5f8fb;
+      padding: 15px 17px;
+      border-radius: 10px;
+      overflow-wrap: anywhere;
+    }
+    .contact-card strong { display: block; color: var(--navy); margin-bottom: 3px; }
+    .contact-card a { text-decoration: none; color: #426f96; }
+    footer {
+      text-align: center;
+      padding: 24px 16px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 48px 18px 56px; }
+      nav { gap: 12px 18px; }
+      section { padding: 23px 20px; }
+      .education-item { grid-template-columns: 1fr; gap: 2px; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="avatar" aria-label="Fatima Siddique initials">FS</div>
+    <h1>Fatima Siddique</h1>
+    <p>BS Artificial Intelligence Student · 1st Semester</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#interests">Interests</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p class="intro">
+        I am a motivated BS Artificial Intelligence student seeking to develop
+        strong skills in programming, data analysis, and emerging technologies
+        through academic learning and practical projects. I am interested in
+        learning new technologies and improving my computer skills.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="education-item">
+        <div class="date">2026 – Present</div>
+        <div>
+          <h3>BS Artificial Intelligence</h3>
+          <p>Punjab Tianjin University of Technology</p>
+        </div>
+      </div>
+      <div class="education-item">
+        <div class="date">2024 – 2026</div>
+        <div>
+          <h3>Intermediate</h3>
+          <p>Government Graduate College Samanabad, Lahore</p>
+        </div>
+      </div>
+      <div class="education-item">
+        <div class="date">2022 – 2024</div>
+        <div>
+          <h3>Matriculation</h3>
+          <p>Al-Munawar Public High School, Lahore</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="tags">
+        <span class="tag">MS Word</span>
+        <span class="tag">MS Excel</span>
+        <span class="tag">MS PowerPoint</span>
+        <span class="tag">Canva</span>
+        <span class="tag">Internet Browsing</span>
+        <span class="tag">Teamwork</span>
+      </div>
+    </section>
+
+    <section id="languages">
+      <h2>Languages</h2>
+      <div class="tags">
+        <span class="tag">Urdu</span>
+        <span class="tag">English</span>
+      </div>
+    </section>
+
+    <section id="interests">
+      <h2>Interests</h2>
+      <div class="tags">
+        <span class="tag">Learning New Technology</span>
+        <span class="tag">Reading</span>
+        <span class="tag">Computer Skills</span>
+        <span class="tag">Team Activities</span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <strong>Email</strong>
+          <a href="mailto:fatimasiddique592@gmail.com">fatimasiddique592@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <strong>Phone</strong>
+          <a href="tel:03178810418">03178810418</a>
+        </div>
+        <div class="contact-card">
+          <strong>Location</strong>
+          Lahore, Pakistan
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Fatima Siddique · Personal Portfolio</footer>
+</body>
+</html>
